@@ -1,3 +1,6 @@
+
+///
+/// 
 /// Clave gratuita de Finnhub (precio actual de acciones de EE.UU.).
 ///
 /// Cómo conseguirla: entrá a https://finnhub.io, creá una cuenta gratis y
@@ -8,4 +11,5 @@
 /// con la cuenta gratuita el riesgo es bajo, pero conviene saberlo.
 ///
 /// Si la dejás vacía, la app usa Yahoo para el precio actual de EE.UU.
-const String kFinnhubApiKey = 'dbib9hpr01qie36m15agdbib9hpr01qie36m15b0';
+const String kFinnhubApiKey = String.fromEnvironment(
+  'API_KEY_FINHUB');

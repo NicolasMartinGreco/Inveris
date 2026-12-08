@@ -29,6 +29,8 @@ environment:
 # versions available, run `flutter pub outdated`.
 dependencies:
   flutter:
+    assets:
+      - .env
     sdk: flutter
   flutter_localizations:
     sdk: flutter
@@ -43,6 +45,7 @@ dependencies:
   cloud_firestore: ^7.1.0
   intl: any
   http: ^1.6.0
+  flutter_dotenv: ^6.0.2
 
 dev_dependencies:
   flutter_test:

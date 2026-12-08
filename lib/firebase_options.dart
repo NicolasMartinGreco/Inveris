@@ -52,11 +52,12 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyA97L63S99OHL5AksbE11ivIhZDUE7mLbo',
-    appId: '1:803742482217:android:2641bbde2477300c860138',
-    messagingSenderId: '803742482217',
-    projectId: 'allowyourinvestment',
-    storageBucket: 'allowyourinvestment.firebasestorage.app',
+
+    static const FirebaseOptions android = FirebaseOptions(
+    apiKey: String.fromEnvironment('FIREBASE_API_KEY'),
+    appId: String.fromEnvironment('FIREBASE_APP_ID'),
+    messagingSenderId: String.fromEnvironment('FIREBASE_MESSAGING_SENDER_ID'),
+    projectId: String.fromEnvironment('FIREBASE_PROJECT_ID'),
+    storageBucket: String.fromEnvironment('FIREBASE_STORAGE_BUCKET'),
   );
 }
